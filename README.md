@@ -53,10 +53,10 @@
   <br/>
 
   <img
-    src="./assets/barra-roxa.svg"
-    width="100%"
-    alt="Purple neon bar"
-  />
+  src="./assets/barra-roxa.svg"
+  width="100%"
+  alt=""
+/>
 
 </div>
 
