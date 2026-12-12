@@ -31,38 +31,3 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Esau-SoftEng
-          outputs: |
-           dist/snake-dark.svg?color_snake=#00f5d4&color_dots=#0d1117,#3a0ca3,#7209b7,#f72585,#ffbe0b
-
-            dist/snake-dark.svg?color_snake=#c084fc&color_dots=#161b22,#064e3b,#059669,#10b981,#34d399
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
