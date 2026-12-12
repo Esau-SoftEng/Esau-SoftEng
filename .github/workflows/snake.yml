@@ -17,12 +17,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake
+      - name: Generate Purple Snake
         uses: Platane/snk@v3
         with:
           github_user_name: Esau-SoftEng
           outputs: |
-            dist/snake.svg?color_snake=%23A855F7&color_dots=%23161020,%233B1D5A,%237200E8,%239400FF,%23C084FC
+            dist/snake.svg?color_snake=%23A855F7&color_dots=%23151020,%233B1D5A,%237200E8,%239400FF,%23C084FC
+            dist/snake-dark.svg?color_snake=%23A855F7&color_dots=%23151020,%233B1D5A,%237200E8,%239400FF,%23C084FC
 
       - name: Publish Snake
         uses: peaceiris/actions-gh-pages@v3
