@@ -1,4 +1,3 @@
-
 <h2 align="left">𝗛𝗶 👋! 𝗠𝘆 𝗻𝗮𝗺𝗲 𝗶𝘀 𝗘𝘀𝗮ú 𝗮𝗻𝗱 𝗜'𝗺 𝗮 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 𝘀𝘁𝘂𝗱𝗲𝗻𝘁.</h2>
 
 
@@ -44,27 +43,11 @@
 
 <div align="center">
 
-  
-<div align="center">
-
-  <img
-    src="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/github-snake.svg"
-    width="100%"
-    alt="GitHub contribution snake"
-  />
-
-  <br/>
-
-  <img
-    src="./assets/barra-roxa.svg"
-    width="100%"
-    alt="Purple neon bar"
-  />
-
-</div>
-
-<br/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/snake.svg">
+    <img src="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/snake.svg" alt="Snake animation" width="100%" />
+  </picture>
 
 </div>
 
