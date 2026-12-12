@@ -22,7 +22,8 @@ jobs:
         with:
           github_user_name: Esau-SoftEng
           outputs: |
-            dist/snake.svg?color_snake=#a855f7&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
+           dist/snake-dark.svg?color_snake=#00f5d4&color_dots=#0d1117,#3a0ca3,#7209b7,#f72585,#ffbe0b
+
             dist/snake-dark.svg?color_snake=#c084fc&color_dots=#161b22,#064e3b,#059669,#10b981,#34d399
 
       - name: Deploy Snake
