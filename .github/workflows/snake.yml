@@ -17,17 +17,18 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate snake
+      - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: Esau-SoftEng
           outputs: |
-            dist/github-snake.svg?color_snake=%23A855F7&color_dots=%23161B22,%230D4429,%23006D32,%2300A34A,%2339D353
+            dist/snake.svg?color_snake=%23A855F7&color_dots=%23161B22,%230D4429,%23006D32,%2300A34A,%2339D353
+            dist/snake-dark.svg?color_snake=%23A855F7&color_dots=%23161B22,%230D4429,%23006D32,%2300A34A,%2339D353
 
-      - name: Publish
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Deploy to output branch
+        uses: peaceiris/actions-gh-pages@v3
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
