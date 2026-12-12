@@ -44,11 +44,27 @@
 
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/snake.svg">
-    <img src="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/snake.svg" alt="Snake animation" width="100%" />
-  </picture>
+  
+<div align="center">
+
+  <img
+    src="https://raw.githubusercontent.com/Esau-SoftEng/Esau-SoftEng/output/github-snake.svg"
+    width="100%"
+    alt="GitHub contribution snake"
+  />
+
+  <br/>
+
+  <img
+    src="./assets/barra-roxa.svg"
+    width="100%"
+    alt="Purple neon bar"
+  />
+
+</div>
+
+<br/>
+
 
 </div>
 
